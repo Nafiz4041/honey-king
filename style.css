@@ -121,6 +121,8 @@ html:not(.live) .table .shot::after{background:linear-gradient(#c9cec6,rgba(18,1
 @media (max-aspect-ratio:4/5) and (max-height:640px){.live .eight{bottom:calc(252px + var(--bar))}.live .nine{top:70px;width:auto}.nine h2{font-size:1.625rem;white-space:nowrap}.live .places{gap:3px}.live .places li,.live .places li:nth-child(n){font-size:.9375rem}.live .shelf .price{font-size:.9375rem}h1{font-size:2.375rem}.say h2{font-size:2rem}.say p{font-size:1.0625rem}}
 :root{--jar:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 27 31' fill='none' stroke='%23000' stroke-width='2.1' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M8 2h11v5H8zM8.500 7C8.500 10 3.500 10.500 3.500 15v10.500a4 4 0 0 0 4 4h12a4 4 0 0 0 4-4V15c0-4.500-5-5-5-8M3.500 18.500c4 2.600 6.500-1.600 10-.4s6 2.200 10 .4'/%3E%3C/svg%3E")}
 .live.wait .credit{visibility:hidden!important}
-@media (max-aspect-ratio:4/5){.flat img:not(.c){object-position:13% 50%}}
+@media (max-aspect-ratio:4/5){.flat img:not(.c){object-position:3% 50%}}
 @media (max-aspect-ratio:4/5){.live .nine p{display:none}.one{max-width:26em}.one p{max-width:15.5em}}
 @media (max-aspect-ratio:4/5){.live .six::before{content:"";position:absolute;z-index:-1;left:calc(-1*var(--pad));width:100vw;top:-13lvh;bottom:-110px;background:linear-gradient(rgba(13,19,36,.74),rgba(13,19,36,.62) 68%,transparent)}}
+/* the first second, before the code arrives: the words already stand where they will stay */
+@media (max-aspect-ratio:4/5){html:not(.live) .one{padding-top:44lvh}}@media (max-aspect-ratio:4/5) and (max-height:700px){html:not(.live) .one{padding-top:38lvh}}
