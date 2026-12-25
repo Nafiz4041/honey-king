@@ -126,3 +126,25 @@ html:not(.live) .table .shot::after{background:linear-gradient(#c9cec6,rgba(18,1
 @media (max-aspect-ratio:4/5){.live .six::before{content:"";position:absolute;z-index:-1;left:calc(-1*var(--pad));width:100vw;top:-13lvh;bottom:-110px;background:linear-gradient(rgba(13,19,36,.74),rgba(13,19,36,.62) 68%,transparent)}}
 /* the first second, before the code arrives: the words already stand where they will stay */
 @media (max-aspect-ratio:4/5){html:not(.live) .one{padding-top:44lvh}}@media (max-aspect-ratio:4/5) and (max-height:700px){html:not(.live) .one{padding-top:38lvh}}
+
+/* ===== a real phone (class mob): one thing at a time ===== */
+.mob #bar,.mob .snd{transition:translate .38s cubic-bezier(.3,.7,.2,1)}.mob.tuck #bar{translate:0 -110%}:is(.mob.tuck,.mob.buy) .snd{translate:80px 0}
+.mob .live .credit,.mob.live .credit{display:none}
+.mob.live .two{bottom:calc(10px + var(--bar))}.mob.live .two h2{font-size:min(8.8vw,2.5rem)}.mob.live .wake{margin:14px 0 0}
+.mob.live .eight{bottom:calc(246px + var(--bar))}.mob.live .places{bottom:calc(26px + var(--bar))}.mob.live .eight::before{content:"";position:absolute;z-index:-1;left:calc(-1*var(--pad));width:100vw;top:-74px;height:480px;background:linear-gradient(transparent,rgba(14,27,24,.88) 66px,rgba(12,24,26,.96))}
+.mob.live #after{margin-top:-43svh;background:linear-gradient(transparent,#0b0704 96px)}
+.mob #after>section:nth-child(2){background:var(--night)}
+.mshop{padding:10px var(--pad) 56px;color:#fff6e4}
+.live .mshop :is(.shelf,.sizes,.sample){position:static;opacity:1;visibility:visible;width:auto;margin:0;transform:none}
+.live .mshop .sizes{display:flex;justify-content:flex-start;gap:8px;padding:0 0 10px;text-shadow:none}.live .mshop .sizes label{min-height:48px;padding:0;display:inline-flex;align-items:center}.live .mshop .sizes span{padding:10px 14px 9px;border-radius:24px;font-size:1.0625rem}.live .mshop .sizes input:checked+span{background:#fff6e4;color:var(--ink);text-decoration:none;border-color:transparent}
+.live .mshop .shelf{display:block}.live .mshop .shelf li{display:grid;grid-template-columns:66px minmax(0,1fr) auto;grid-template-areas:"i n p" "i q a";gap:2px 14px;align-items:center;min-height:0;padding:16px 0;border-top:1px solid rgba(255,246,228,.16)}
+.mshop li img{grid-area:i;width:66px;height:auto;display:block}.live .mshop .shelf h3{white-space:normal;grid-area:n;font-size:1.3125rem;line-height:1.15;align-self:end}.live .mshop .shelf .price{grid-area:p;font-size:1.125rem;font-weight:600;text-align:right;align-self:end;line-height:1.3}
+.live .mshop .take{grid-area:q;justify-content:flex-start;margin-left:-13px}.live .mshop .take button{width:46px;height:48px;font-size:1.625rem}.live .mshop .add{grid-area:a;min-width:84px;min-height:46px;padding:2px 18px 0;border-radius:24px;background:#d38a0b;color:#23180d;text-align:center;text-decoration:none;font-size:1.0625rem}.live .mshop .add:active{background:#e8a42a}
+.live .mshop .sample{padding-top:14px;border-top:1px solid rgba(255,246,228,.16);font-size:.9375rem;opacity:.8}
+.mob.live .nine{top:70px}
+@media (max-aspect-ratio:4/5) and (max-height:640px){.mob.live .one{top:36%}.mob.live h1{font-size:2.125rem;max-width:7em}.mob.live .one p{margin-top:6px}}
+@media (max-aspect-ratio:4/5) and (min-height:701px){.mob.live .one{top:40%}}
+@media (max-aspect-ratio:4/5){.mob.live .nine p{display:block;position:absolute;left:0;top:calc(var(--edge) - 70px + 22px);width:calc(100vw - 2*var(--pad));margin:0;max-width:18em;color:#fff6e4;text-shadow:0 1px 10px rgba(16,12,4,.8);transition:opacity .3s}.mob.live.buy .nine p{opacity:0}}
+/* a phone on its side */
+@media (min-aspect-ratio:4/5) and (max-height:480px){.live .credit{display:none}.deck:not(.past) .snd{visibility:hidden}}
+@media (max-aspect-ratio:4/5) and (max-height:599px){.mob.live .one{top:33%}.mob.live .one p{max-width:11.2em}}
