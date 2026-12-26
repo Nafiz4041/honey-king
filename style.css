@@ -162,3 +162,16 @@ html:not(.live) .table .shot::after{background:linear-gradient(#c9cec6,rgba(18,1
  .live .mshop .take button{width:44px;height:44px;font-size:1.375rem}.live .mshop .add{min-height:44px;min-width:74px;font-size:.9375rem;padding-inline:15px}.live .mshop .sizes span{font-size:.9375rem;padding:7px 13px 6px}
 }
 @media (max-aspect-ratio:4/5) and (max-height:640px){.mob.live h1{max-width:none}.mob.live .one p{max-width:15.5em}}
+
+/* ===== phones: one clear order of size. A short headline leads, a softer line explains, and there is air between them ===== */
+.mshop .kind{grid-area:k;margin:0;font-size:.9375rem;line-height:1.3;color:#d9ccb4}
+@media (max-aspect-ratio:4/5){
+ .mob.live :is(h1,h2,h3),.mob .places b,.mob #after :is(dt,summary){letter-spacing:-.005em}
+ .mob.live h1{font-size:min(9vw,2.5rem);line-height:1.12}.mob.live .say h2,.mob.live .two h2{font-size:min(7.3vw,2.125rem);line-height:1.16}.mob #after h2{line-height:1.16}
+ .mob.live .say p{margin-top:12px;font-size:1rem;line-height:1.55;max-width:18.5em;text-wrap:pretty;color:color-mix(in srgb,currentColor 84%,transparent)}
+ .mob.live :is(.four,.five,.six,.seven,.nine){top:78px;right:auto}.mob.live :is(.five,.six){width:min(72vw,20rem)}.mob.live .four{width:49vw}.mob.live .seven{width:60vw}.mob.live .nine h2{white-space:normal;max-width:48vw}.mob.live .nine p{color:#fff6e4;margin:0}
+ .live .mshop .shelf h3{font-size:1.0625rem}.mob summary{text-wrap:balance}
+ .mob #after :is(dd,p){line-height:1.55}.mob #after .table dl{gap:1.35rem}.mob summary{padding-block:1.2rem}
+ .live .mshop .shelf li{grid-template-areas:"i n p" "i k k" "i q a";padding:18px 0;row-gap:3px}.live .mshop .take{margin-top:4px}.live .mshop .add{margin-top:4px}
+}
+@media (max-aspect-ratio:4/5){.mob.live .seven::before{content:"";position:absolute;z-index:-1;left:calc(-1*var(--pad));width:100vw;top:-78px;height:330px;background:radial-gradient(ellipse 78vw 210px at 24vw 118px,rgba(16,20,8,.62),rgba(16,20,8,.46) 55%,transparent)}}
